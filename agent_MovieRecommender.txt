@@ -1,0 +1,22 @@
+AGENT: MovieRecommender
+
+STEP
+name=collectGenre
+prompt=Ask the user about their favourite movie genre
+systemPrompt=Collect the preferred genre from the user
+output=STRING
+ENDSTEP
+
+STEP
+name=collectMood
+prompt=Ask the user about their current mood
+systemPrompt=Determine the mood of the user to refine recommendations
+output=STRING
+ENDSTEP
+
+STEP
+name=recommendMovies
+prompt=Recommend movies based on genre and mood
+systemPrompt=Generate a list of movie recommendations
+output=LIST_STRING
+ENDSTEP

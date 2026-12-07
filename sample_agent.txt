@@ -1,0 +1,8 @@
+AGENT: Demo
+
+STEP
+name=test
+prompt=hello
+systemPrompt=system
+output=STRING
+ENDSTEP

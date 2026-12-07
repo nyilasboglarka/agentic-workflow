@@ -1,0 +1,22 @@
+AGENT: WeatherPlanner
+
+STEP
+name=collectLocation
+prompt=Ask the user for their location
+systemPrompt=Collect the city or region from the user
+output=STRING
+ENDSTEP
+
+STEP
+name=checkWeather
+prompt=Check the current weather for the given location
+systemPrompt=Retrieve weather data for the location
+output=MAP_STRING_STRING
+ENDSTEP
+
+STEP
+name=suggestActivities
+prompt=Suggest activities based on the weather
+systemPrompt=Generate activity recommendations suited to the weather
+output=LIST_STRING
+ENDSTEP
